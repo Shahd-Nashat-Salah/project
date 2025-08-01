@@ -1,0 +1,137 @@
+
+  body {
+          background-color: #fff8f0;
+          color: #333;
+          padding: 20px;
+       }
+  
+  
+  .header {
+             text-align: center;
+             padding: 40px 20px;
+             /* background:linear-gradient(to right, pink,palevioletred,pink );
+             color: white; */
+              border-radius: 10px;    
+              color: rgb(8, 62, 30);
+              background-image: url(flower.jpg);
+          }
+
+  
+ .sticky  { position: sticky;top:0;
+            background: pink; 
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+          }
+
+  .header h1 {
+                font-size: 40px;
+                 margin-bottom: 15px;
+              }
+
+  .header pre   {
+                 font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+              }            
+
+  .about     {display: flex; justify-content: center; justify-content: space-around;
+               border: 2px dashed palevioletred;
+               /* background-image: url(flower.jpg); */
+            }
+
+  .about h2 {
+              color: #e60073;
+              float: right;
+              font-size: 30px;
+              font-weight: bold;
+           }
+  
+  .about pre {    
+              text-align: center;
+              font-size: 15px;
+              line-height: 30px;
+              color: rgb(8, 62, 30);
+             }
+  
+  .gallery {
+              display: flex;
+              justify-content: center;
+              gap: 20px;
+              color: #e60073;
+           }
+                 
+  
+  .gallery img {
+                  width: 150px;
+                  border-radius: 8px;
+                  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                }
+  
+  .gallery img:hover {
+                        transform: scale(1.05);
+                           /* (change size) */
+                      }
+  
+ 
+  .prices table {
+                   width: 80%;
+                   margin: 50px;
+                   border-collapse: collapse;
+                }
+
+  .prices h2{color: #e60073;}              
+  
+  .prices th,
+  .prices td {
+               padding: 10px;
+               text-align: center;
+             }
+  
+  .prices th {
+                background-color: #ffe3e3;
+             }
+  
+  .contact h2 {color: #e60073;}
+  .contact form {
+                   width: 80%;
+                   margin: 20px auto;
+                   background-color: #fff;
+                   padding: 20px;
+                   border: 2px solid #ffd6d6;
+                   border-radius: 10px;
+                }
+  
+  .contact input,
+  .contact textarea,
+  .contact button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  .contact button {
+                    background-color: #ff80aa;
+                    color: white;
+                    cursor: pointer;
+                 }
+  
+  .contact button:hover { background-color: #ff4d88; }
+  
+  
+  .footer {
+              text-align: center;
+              margin-top: 50px;
+              padding: 20px;
+              background-color: #ffe6ea;
+             border-radius: 10px;
+          }
+  
+  .footer a {
+              color: #e60073;
+              text-decoration: none;
+              font-weight: bold;
+           }
+  
+  .footer a:hover {text-decoration: underline;}
+  
+  
